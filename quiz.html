@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal website of Elissa Mezghani, computer engineering student.">
+  <title>Quiz | Elissa Mezghani</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="logo" href="index.html">Elissa<span>.</span></a>
+      <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="education.html">Education</a>
+      <a href="skills.html">Skills</a>
+      <a href="experience.html">Internships</a>
+      <a href="events.html">Events</a>
+      <a href="courses.html">Courses</a>
+      <a href="interests.html">Interests</a>
+      <a href="quiz.html" aria-current="page" class="active">Quiz</a>
+      <a href="contact.html">Contact</a>
+      <a href="iit.html">IIT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+<section class="page-heading"><h1>Web programming quiz</h1><p>Answer all 12 questions and click Submit quiz to see your score and the correct answers.</p></section><form id="quiz-form" class="quiz-form">
+      <fieldset class="card question"><legend>1. What does HTML stand for?</legend>
+        <label><input type="radio" name="q1" value="0" required> Hyper Text Markup Language</label>
+        <label><input type="radio" name="q1" value="1" required> High Technology Machine Language</label>
+        <label><input type="radio" name="q1" value="2" required> Home Tool Markup Language</label>
+      </fieldset>
+      <fieldset class="card question"><legend>2. Which HTML tag creates a hyperlink?</legend>
+        <label><input type="radio" name="q2" value="0" required> &lt;link&gt;</label>
+        <label><input type="radio" name="q2" value="1" required> &lt;a&gt;</label>
+        <label><input type="radio" name="q2" value="2" required> &lt;p&gt;</label>
+      </fieldset>
+      <fieldset class="card question"><legend>3. Which language is used to style a web page?</legend>
+        <label><input type="radio" name="q3" value="0" required> Python</label>
+        <label><input type="radio" name="q3" value="1" required> SQL</label>
+        <label><input type="radio" name="q3" value="2" required> CSS</label>
+      </fieldset>
+      <fieldset class="card question"><legend>4. Which semantic tag represents the main content?</legend>
+        <label><input type="radio" name="q4" value="0" required> &lt;main&gt;</label>
+        <label><input type="radio" name="q4" value="1" required> &lt;title&gt;</label>
+        <label><input type="radio" name="q4" value="2" required> &lt;span&gt;</label>
+      </fieldset>
+      <fieldset class="card question"><legend>5. Which CSS property changes the text color?</legend>
+        <label><input type="radio" name="q5" value="0" required> background</label>
+        <label><input type="radio" name="q5" value="1" required> color</label>
+        <label><input type="radio" name="q5" value="2" required> font-style</label>
+      </fieldset>
+      <fieldset class="card question"><legend>6. What is JavaScript mainly used for on a web page?</legend>
+        <label><input type="radio" name="q6" value="0" required> Creating databases</label>
+        <label><input type="radio" name="q6" value="1" required> Adding interactivity</label>
+        <label><input type="radio" name="q6" value="2" required> Creating image files</label>
+      </fieldset>
+      <fieldset class="card question"><legend>7. Which input type hides the characters a user types?</legend>
+        <label><input type="radio" name="q7" value="0" required> text</label>
+        <label><input type="radio" name="q7" value="1" required> email</label>
+        <label><input type="radio" name="q7" value="2" required> password</label>
+      </fieldset>
+      <fieldset class="card question"><legend>8. Which tag creates an unordered list?</legend>
+        <label><input type="radio" name="q8" value="0" required> &lt;ol&gt;</label>
+        <label><input type="radio" name="q8" value="1" required> &lt;ul&gt;</label>
+        <label><input type="radio" name="q8" value="2" required> &lt;li&gt;</label>
+      </fieldset>
+      <fieldset class="card question"><legend>9. How do you select an element with id=&#x27;menu&#x27; in CSS?</legend>
+        <label><input type="radio" name="q9" value="0" required> #menu</label>
+        <label><input type="radio" name="q9" value="1" required> .menu</label>
+        <label><input type="radio" name="q9" value="2" required> menu()</label>
+      </fieldset>
+      <fieldset class="card question"><legend>10. Which attribute is used to connect an external stylesheet?</legend>
+        <label><input type="radio" name="q10" value="0" required> src</label>
+        <label><input type="radio" name="q10" value="1" required> alt</label>
+        <label><input type="radio" name="q10" value="2" required> href</label>
+      </fieldset>
+      <fieldset class="card question"><legend>11. Which JavaScript method selects an element by its ID?</legend>
+        <label><input type="radio" name="q11" value="0" required> getElementById()</label>
+        <label><input type="radio" name="q11" value="1" required> getStyle()</label>
+        <label><input type="radio" name="q11" value="2" required> selectId()</label>
+      </fieldset>
+      <fieldset class="card question"><legend>12. Which CSS declaration creates a flexible layout?</legend>
+        <label><input type="radio" name="q12" value="0" required> position: fixed</label>
+        <label><input type="radio" name="q12" value="1" required> display: flex</label>
+        <label><input type="radio" name="q12" value="2" required> text-align: center</label>
+      </fieldset>
+      <div class="form-actions"><button class="button" type="submit">Submit quiz</button><button class="button secondary" type="reset">Reset</button></div>
+    </form>
+    <section id="quiz-result" class="card result" hidden aria-live="polite">
+      <h2>Your result</h2><p id="score" class="score"></p>
+      <h3>Correct answers</h3><ol id="answers"></ol>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>&copy; 2026 Elissa Mezghani</p>
+      <p>Web Programming I &middot; IIT Sfax</p>
+    </div>
+  </footer>
+</body>
+</html>
